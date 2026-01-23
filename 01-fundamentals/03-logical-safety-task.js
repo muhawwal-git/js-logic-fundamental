@@ -103,4 +103,4 @@ const roomInfo = {
 const finalName = roomInfo.occupant.profile.name || "Anonymous Tenant"
 const finalPhone = roomInfo.occupant.profile?.phone ?? "No phone"
 const currenBalance = roomInfo.occupant.payment.balance ?? 0
-const debtAlert = roomInfo.occupant.payment.hasDebt && roomInfo.occupant.payment.balance && "pay immadiately"
+const debtAlert = (roomInfo.occupant.payment.hasDebt && roomInfo.occupant.payment.balance === 0) && "pay immadiately"
