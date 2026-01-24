@@ -1,0 +1,15 @@
+body { font-family: sans-serif; background-color: #f4f4f4; display: flex; justify-content: center; padding-top: 50px; }
+.container { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); text-align: center; width: 300px; }
+.room-card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; margin-top: 20px; }
+#status-text { font-weight: bold; color: green; }
+button { margin-top: 10px; padding: 8px 15px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 5px; }
+button:hover { background-color: #0056b3; }
+/* Kostum Default sudah ada di .room-card */
+
+/* Ini Kostum Baru untuk Kamar Terisi */
+.is-occupied {
+    background-color: #2d3436; /* Abu-abu gelap */
+    color: #dfe6e9; /* Putih keabuan */
+    transform: scale(1.05); /* Sedikit membesar */
+    border: 2px solid orange;
+}
