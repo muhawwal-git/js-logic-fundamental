@@ -1,0 +1,5 @@
+const fungsiBiasa = () => "Halo";
+const fungsiAsync = async () => "Halo";
+
+console.log(fungsiBiasa());
+console.log(fungsiAsync());
