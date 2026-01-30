@@ -1,8 +1,19 @@
-// Ambil fungsinya dari file sebelah
-import { hitungSewa, formatRupiah } from './finance.js';
 
-const hargaKamar = 7000000 / 12; // Simulasi harga per bulan
-const durasiSewa = 6;
+import { getPaymentBill } from './billing.js';
 
-const total = hitungSewa(hargaKamar, durasiSewa);
-console.log(`Total tagihan Kos Mawarang: ${formatRupiah(total)}`);
+const kirimPesanKePenghuni = async () => {
+    try {
+        console.log("Menghubungkan ke sistem Kos Mawarang...");
+        
+        // Await akan menunggu hasil objek dari getPaymentBill
+        const data = await getPaymentBill("Awal");
+        
+        // Menggunakan data objek yang sudah diterima
+        console.log(`Halo ${data.nama}, tagihan bulan ini adalah Rp${data.tagihan.toLocaleString('id-ID')}.`);
+        
+    } catch (err) {
+        console.error("Terjadi kesalahan:", err);
+    }
+};
+
+kirimPesanKePenghuni();
